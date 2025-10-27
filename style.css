@@ -1,0 +1,121 @@
+body{
+	margin: 0;
+	font-family: Courier New, monospace;
+}
+
+ul.navbar {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	width: 25%;
+	height: 100%;
+	overflow: auto;
+	position: fixed;
+	background-color: #363A4F;
+}
+
+.title {
+	display: block;
+	color: #dce0e8;
+	padding: 8px 16px;
+	text-decoration: none;
+	font-weight: bold;
+	font-variant: small-caps;
+	font-size: 200%;
+}
+
+ul.navbar a {
+	display: block;
+	color: #dce0e8;
+	padding: 8px 16px;
+	text-decoration: none;
+	font-weight: 500;
+	font-variant: small-caps;
+}
+
+ul.navbar a.active {
+	background-color: #7DC4E4;
+	color: #363A4F;
+}
+
+ul.navbar a:hover:not(.active) {
+	background-color: #8BD5CA;
+	color: #363A4F;
+}
+
+@media screen and (max-width: 900px) {
+	ul.navbar {
+		width: 100%;
+		height: auto;
+		position: relative;
+	}
+
+	ul.navbar li a {
+		float: left;
+		padding: 15px;
+	}
+	
+	div.main {margin: 0;}
+	div.footer {margin: 0;}
+}
+
+@media screen and (max-width: 400px){
+	ul.navbar li a{
+		text-align: center;
+		float: none;
+	}
+}
+
+div.typer {
+	display: flex;
+	justify-content: center;
+}
+
+.typer h1 {
+	margin-inline: auto;
+	overflow: hidden;
+	white-space: nowrap;
+	border-right: 1px solid;
+	animation: typing 2s steps(25) forwards, blink 1s step-end infinite;
+}
+
+@keyframes typing {
+	from{
+		width: 0;
+	}
+	to{
+		width: 100%;
+	}
+}
+
+@keyframes blink {
+	50% {
+		border-color: transparent;
+	}
+}
+
+div.main {
+	margin-left: 25%;
+	padding: 1px 16px;
+	height: 1000px;
+	color: #4c4f69;
+}
+
+div.footer {
+	margin-left: 25%;
+	padding: 1px 20px;
+	height: 25%;
+	background-color: #7287fd;
+	justify-content: center;
+}
+
+div.footer p {
+	text-align: center;
+	font-weight: 500;
+}
+
+img.logo {
+	width: 35%;
+	height: auto;
+	display: block;
+}
